@@ -68,6 +68,90 @@
     --color-body: var(--color-gray-10);
     --color-border: rgba(255, 255, 255, 0.05);
     --border-radius: 3px;
+
+    --font-1 : "Public Sans", sans-serif;
+    --font-2 : "DM Serif Display", serif;
+
+    /* monospace
+    */
+    /* spacing
+     * base font size: 19px 
+     * vertical space unit : 32px
+     */
+    --base-size      : 62.5%;
+    --multiplier     : 1;
+    --base-font-size : calc(1.9rem * var(--multiplier));
+    --space          : calc(3.2rem * var(--multiplier));
+
+    /* vertical spacing 
+     */
+    --vspace-0_125 : calc(0.125 * var(--space));
+    --vspace-0_25  : calc(0.25 * var(--space));
+    --vspace-0_375 : calc(0.375 * var(--space));
+    --vspace-0_5   : calc(0.5 * var(--space));
+    --vspace-0_625 : calc(0.625 * var(--space));
+    --vspace-0_75  : calc(0.75 * var(--space));
+    --vspace-0_875 : calc(0.875 * var(--space));
+    --vspace-1     : calc(var(--space));
+    --vspace-1_25  : calc(1.25 * var(--space));
+    --vspace-1_5   : calc(1.5 * var(--space));
+    --vspace-1_75  : calc(1.75 * var(--space));
+    --vspace-2     : calc(2 * var(--space));
+    --vspace-2_5   : calc(2.5 * var(--space));
+    --vspace-3     : calc(3 * var(--space));
+    --vspace-3_5   : calc(3.5 * var(--space));
+    --vspace-4     : calc(4 * var(--space));
+    --vspace-4_5   : calc(4.5 * var(--space));
+    --vspace-5     : calc(5 * var(--space));
+
+    /* type scale
+     * ratio 1:2 | base: 19px
+     * -------------------------------------------------------
+     *
+     * --text-display-3 = (81.70px)
+     * --text-display-2 = (68.08px)
+     * --text-display-1 = (56.73px)
+     * --text-xxxl      = (47.28px)
+     * --text-xxl       = (39.40px)
+     * --text-xl        = (32.83px)
+     * --text-lg        = (27.36px)
+     * --text-md        = (22.80px)
+     * --text-size      = (19.00px) BASE
+     * --text-sm        = (15.83px)
+     * --text-xs        = (13.19px)
+     *
+     * ---------------------------------------------------------
+     */
+    --text-scale-ratio : 1.2;
+    --text-size        : var(--base-font-size);
+    --text-xs          : calc((var(--text-size) / var(--text-scale-ratio)) / var(--text-scale-ratio));
+    --text-sm          : calc(var(--text-xs) * var(--text-scale-ratio));
+    --text-md          : calc(var(--text-sm) * var(--text-scale-ratio) * var(--text-scale-ratio));
+    --text-lg          : calc(var(--text-md) * var(--text-scale-ratio));
+    --text-xl          : calc(var(--text-lg) * var(--text-scale-ratio));
+    --text-xxl         : calc(var(--text-xl) * var(--text-scale-ratio));
+    --text-xxxl        : calc(var(--text-xxl) * var(--text-scale-ratio));
+    --text-display-1   : calc(var(--text-xxxl) * var(--text-scale-ratio));
+    --text-display-2   : calc(var(--text-display-1) * var(--text-scale-ratio));
+    --text-display-3   : calc(var(--text-display-2) * var(--text-scale-ratio));
+
+    /* default button height
+     */
+    --vspace-btn : var(--vspace-2);
+    --font-mono : Consolas, "Andale Mono", Courier, "Courier New", monospace;
+
+    --text-scale-ratio : 1.2;
+    --text-size        : var(--base-font-size);
+    --text-xs          : calc((var(--text-size) / var(--text-scale-ratio)) / var(--text-scale-ratio));
+    --text-sm          : calc(var(--text-xs) * var(--text-scale-ratio));
+    --text-md          : calc(var(--text-sm) * var(--text-scale-ratio) * var(--text-scale-ratio));
+    --text-lg          : calc(var(--text-md) * var(--text-scale-ratio));
+    --text-xl          : calc(var(--text-lg) * var(--text-scale-ratio));
+    --text-xxl         : calc(var(--text-xl) * var(--text-scale-ratio));
+    --text-xxxl        : calc(var(--text-xxl) * var(--text-scale-ratio));
+    --text-display-1   : calc(var(--text-xxxl) * var(--text-scale-ratio));
+    --text-display-2   : calc(var(--text-display-1) * var(--text-scale-ratio));
+    --text-display-3   : calc(var(--text-display-2) * var(--text-scale-ratio));
     
 }
 
@@ -79,7 +163,7 @@ html
 *{
     margin: 0;
     padding: 0;
-    font-family: 'Palatinolinotype', 'Inter', sans-serif;
+    font-family: 'DM Serif Display', 'Inter', sans-serif;
     box-sizing: border-box;	
     -webkit-user-select: none;
     -moz-user-select: none;
@@ -764,12 +848,7 @@ h3.how{
     
 
 }
-.sublimeText{
-    background: linear-gradient(to right, #fc5c7d, #6a82fb);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    
-}
+
 .radialText{
     background: radial-gradient( circle 20px at -6.7% 50%, rgba(80,131,73,1) 0%, rgba(140,209,131,1) 26.2%, rgba(178,231,170,1) 50.6%, rgba(144,213,135,1) 74.1%, rgba(75,118,69,1) 100.3% );
 
@@ -1426,4 +1505,220 @@ label {
     align-items: center;
     
   
+}
+
+/* ===================================================================
+ * # ABOUT
+ *
+ *
+ * ------------------------------------------------------------------- */
+
+.s-about {
+    padding-top    : var(--vspace-4);
+    padding-bottom : var(--vspace-3);
+}
+
+/* --------------------------------------------------------------------
+ * ## about info
+ * -------------------------------------------------------------------- */
+.about-info {
+    --gutter    : 0;
+    width       : 100%;
+    align-items : center;
+}
+
+.about-info__pic {
+    object-fit     : cover;
+    margin         : 0;
+    vertical-align : bottom;
+}
+
+.about-info__text {
+    padding     : var(--vspace-3_5) 10vw var(--vspace-2) 0;
+    margin-left : -4rem;
+}
+
+.about-info__text .text-pretitle {
+    margin-bottom : var(--vspace-1);
+}
+
+.about-info__text .btn {
+    margin-top    : var(--vspace-1);
+    margin-bottom : 0;
+}
+
+/* --------------------------------------------------------------------
+ * ## about expertise
+ * -------------------------------------------------------------------- */
+.about-expertise {
+    padding-top : calc(6 * var(--space));
+}
+
+.about-expertise .skills-list {
+    list-style  : none;
+    margin-top  : var(--vspace-1);
+    margin-left : 0;
+}
+
+.about-expertise .skills-list li {
+    display      : inline-block;
+    padding-left : 0;
+}
+
+.about-expertise .skills-list li:not(:last-child)::after {
+    content : ", ";
+}
+
+/* --------------------------------------------------------------------
+ * ## about timelines
+ * -------------------------------------------------------------------- */
+.about-timelines {
+    --timeline-left-padding : var(--vspace-1_75);
+    --timeline-top-adjust   : var(--vspace-0_5);
+    padding-top             : var(--vspace-3);
+}
+
+.about-timelines .text-pretitle {
+    margin-left : var(--timeline-left-padding);
+}
+
+.timeline {
+    margin-top    : var(--vspace-1_25);
+    padding-right : 1vw;
+    position      : relative;
+}
+
+.timeline::before {
+    content          : "";
+    display          : block;
+    width            : 1px;
+    height           : calc(100% - var(--timeline-top-adjust));
+    background-color : var(--color-border);
+    position         : absolute;
+    top              : var(--timeline-top-adjust);
+    left             : 3px;
+}
+
+.timeline__block {
+    padding-left   : var(--timeline-left-padding);
+    padding-bottom : var(--vspace-0_5);
+    position       : relative;
+}
+
+.timeline__block:last-child {
+    padding-bottom : 0;
+}
+
+.timeline__bullet {
+    display          : block;
+    height           : 8px;
+    width            : 8px;
+    border-radius    : 50%;
+    background-color : var(--color-1);
+    position         : absolute;
+    top              : var(--timeline-top-adjust);
+    left             : 0;
+}
+
+.timeline__title {
+    font-family   : var(--font-1);
+    font-weight   : 500;
+    font-size     : var(--text-lg);
+    margin-top    : 0;
+    margin-bottom : var(--vspace-0_125);
+}
+
+.timeline__meta {
+    font-family   : var(--font-1);
+    font-weight   : 300;
+    font-size     : calc(var(--text-size) * 1.1053);
+    margin-top    : 0;
+    margin-bottom : var(--vspace-0_125);
+}
+
+.timeline__timeframe {
+    font-size      : var(--text-xs);
+    line-height    : var(--vspace-0_75);
+    text-transform : uppercase;
+    letter-spacing : .2em;
+    color          : var(--color-text-light);
+    margin-top     : -.2rem;
+}
+
+/* ------------------------------------------------------------------- 
+ * responsive:
+ * about
+ * ------------------------------------------------------------------- */
+@media screen and (max-width: 1300px) {
+    .about-info__text {
+        padding : var(--vspace-2) 8rem var(--vspace-1_5) 0;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .about-info {
+        --gutter  : 1.6rem;
+        width     : 92%;
+        max-width : 800px;
+    }
+
+    .about-info__text {
+        padding     : var(--vspace-1) 0 0 0;
+        margin-left : 0;
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    .about-timelines {
+        --timeline-left-padding : var(--vspace-1_25);
+    }
+}
+
+@media screen and (max-width: 800px) {
+    .about-timelines {
+        --timeline-left-padding : var(--vspace-1_5);
+    }
+
+    .about-timelines .column+.column {
+        margin-top : var(--vspace-1_5);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .about-info {
+        width : 100%;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .about-timelines {
+        --timeline-left-padding : var(--vspace-1);
+    }
+}
+
+
+
+
+.row {
+    width     : 92%;
+    max-width : var(--width-grid-max);
+    margin    : 0 auto;
+    display   : flex;
+    flex-flow : row wrap;
+}
+
+.row .row {
+    width        : auto;
+    max-width    : none;
+    margin-left  : calc(var(--gutter) * -1);
+    margin-right : calc(var(--gutter) * -1);
+}
+
+.lg-6 {
+    flex  : none;
+    width : 50%;
+}
+
+.row.about-timelines{
+    color: white;
 }
