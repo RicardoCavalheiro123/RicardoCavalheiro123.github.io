@@ -1,134 +1,181 @@
 <!DOCTYPE html>
-<html lang="en">
+<html class="no-js ss-preload" lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
 
-    <link rel="stylesheet" type="text/css" href="css/style.css">
-    <link rel="stylesheet" type="text/css" href="css/font.css">
-    <link rel="stylesheet" type="text/css" href="css/responsive.css">
-    <link href='https://fonts.googleapis.com/css?family=Arvo:700' rel='stylesheet' type='text/css'>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css"
-        integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-    <link href='https://fonts.googleapis.com/css?family=Raleway:300,100' rel='stylesheet' type='text/css'>
+    <!--- basic page needs
+    ================================================== -->
+    <meta charset="utf-8">
+    <title>Ricardo Cavalheiro – Software Engineer</title>
 
-    <link rel="icon" type="image/gif" href="img/pf.jpg">
-    <!-- Scroll Reveal -->
-    <script src="https://unpkg.com/scrollreveal"></script>
-    <!-- Latest compiled and minified CSS -->
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <meta name="description"
+        content="Portfolio of Ricardo Cavalheiro – software engineer passionate about full-stack development, AI, and immersive tech.">
+    <meta name="author" content="Ricardo Cavalheiro">
 
-    <!-- jQuery library -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
 
-    <!-- Latest compiled JavaScript -->
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.5.1/ScrollTrigger.min.js"></script>
+    <!-- mobile specific metas
+    ================================================== -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <script src="https://code.jquery.com/jquery-3.7.0.min.js"
-        integrity="sha256-2Pmvv0kuTBOenSvLm6bvfBSSHrUJ+3A7x6P5Ebd07/g=" crossorigin="anonymous"></script>
+    <!-- CSS
+    ================================================== -->
+    <link rel="stylesheet" href="css/vendor.css">
+    <link rel="stylesheet" href="css/styles.css">
 
-    <script src="js/name.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.0/gsap.min.js"></script>
-
-    <script src="js/loading_screen.js" defer></script>
-
-    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
-
-    <script src="https://kit.fontawesome.com/221bee115b.js" crossorigin="anonymous"></script>
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <!-- favicons
+    ================================================== -->
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="ricardo_favicon.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="ricardo_favicon.png">
+    <link rel="manifest" href="site.webmanifest">
 
 </head>
 
-<body class="loading">
+<body id="top">
 
 
-
-    <div class="loading-container">
-        <div class="loading-screen" style="top: calc(0px);">
-
-            <div class="rounded-div-wrap top">
-                <div class="loading_text_div">
-                    <h2 class="loading_text">
-                        <div class="dot"></div>Bem-vindo
-                    </h2>
-                </div>
-            </div>
+    <!-- # preloader
+    ================================================== -->
+    <div id="preloader">
+        <div id="loader">
         </div>
     </div>
 
 
-    <main>
-        <header class="header_row">
-            <nav class="column lg-12 main-nav">
-                <ul>
-                    <li id="in" class="scrolled"><a href="#intro" class="smooth-scroll">Intro</a></li>
-                    <li id="skill"><a href="#myskills" class="smooth-scroll">Skills</a></li>
-                    <li id="m"><a href="#more" class="smooth-scroll">Contact</a></li>
-                    <li><a href="projects.html" class="smooth-scroll">Projects</a></li>
+    <!-- # page wrap
+    ================================================== -->
+    <div class="s-pagewrap">
 
-                    <li><a href="resume.pdf" target="_blank">Resume</a></li>
-                </ul>
-            </nav>
-        </header>
-        <div class="check_toggle">
-            <input type="checkbox" id="darkmode-toggle" />
-            <label for="darkmode-toggle">
-                <svg class="moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                    <g>
-                        <path fill="none" d="M0 0h24v24H0z" />
-                        <path fill-rule="nonzero"
-                            d="M10 7a7 7 0 0 0 12 4.9v.1c0 5.523-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2h.1A6.979 6.979 0 0 0 10 7zm-6 5a8 8 0 0 0 15.062 3.762A9 9 0 0 1 8.238 4.938 7.999 7.999 0 0 0 4 12z" />
-                    </g>
-                </svg>
-                <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="200" height="200" fill="currentColor"
-                    class="bi bi-sun" viewBox="0 0 16 16" id="IconChangeColor">
-                    <path
-                        d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0zm-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0zm9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707zM4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708z"
-                        id="mainIconPathAttribute" fill="#ffffff"></path>
-                </svg>
-            </label>
+        <div class="circles">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
         </div>
-        <div class="page">
 
 
+        <!-- ## site header 
+        ================================================== -->
+        <header class="s-header">
 
-            <div class="container d-flex">
-                <div class="aboutme" id="intro">
+            <div class="header-mobile">
+                <span class="mobile-home-link"><a href="index.html">Ricardo.</a></span>
+                <a class="mobile-menu-toggle" href="#0"><span>Menu</span></a>
+            </div>
 
-                    <div class="information">
-                        <div class="name">
+            <div class="row wide main-nav-wrap">
+                <nav class="column lg-12 main-nav">
+                    <ul>
+                        <li><a href="index.html" class="home-link">Ricardo.</a></li>
+                        <li class="current"><a href="#intro" class="smoothscroll">Intro</a></li>
+                        <li><a href="#about" class="smoothscroll">About</a></li>
+                  
+                        <li><a href="#contact" class="smoothscroll">Say Hello</a></li>
+                    </ul>
+                </nav>
+            </div>
 
-                            <p class="letters with-line text-pretitle">Ricardo Cavalheiro</p>
+        </header> <!-- end s-header -->
 
+
+        <!-- ## main content
+        ==================================================- -->
+        <main class="s-content">
+
+
+            <!-- ### intro
+            ================================================== -->
+            <section id="intro" class="s-intro target-section">
+
+                <div class="row intro-content wide">
+
+                    <div class="column">
+                        <div class="text-pretitle with-line">
+                            Welcome
                         </div>
 
+                        <h1 class="text-huge-title">
+                            I am Ricardo, <br>
+                            a Software Engineer <br>
+                            based in Portugal.
 
-                        <div class="subText">
-                            <p>Bachelor's in <span class="sublimeText">Informatics and Computing Engineering</span> from
-                                Faculdade de Engenharia da Universidade do Porto.</p>
-                            <p>Excited to pursue a master's degree in 2023/2024.</p>
-
-                        </div>
-                        <div class="d-flex flex-row">
-                            <a href="projects.html" class="btn cta smoothscroll opac0" id="check_projects">
-                                Check out my projects
-                            </a>
-                            <lottie-player id="l1" src="https://assets9.lottiefiles.com/packages/lf20_WMwjZpLAMp.json"
-                                background="transparent" speed="1" style="width: 300px; height: 300px;" loop
-                                autoplay></lottie-player>
-                        </div>
-
-
-
-
+                        </h1>
                     </div>
 
+                  <ul class="intro-social">
+    <li><a href="https://linkedin.com/in/ricardo-almeida-cavalheiro" target="_blank">LinkedIn</a></li>
+    <li><a href="https://github.com/RicardoCavalheiro123" target="_blank">GitHub</a></li>
+</ul>
 
-                </div>
+
+                </div> <!-- end intro content -->
+
+                <a href="#about" class="intro-scrolldown smoothscroll">
+                    <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"
+                        fill-rule="evenodd" clip-rule="evenodd">
+                        <path
+                            d="M11 21.883l-6.235-7.527-.765.644 7.521 9 7.479-9-.764-.645-6.236 7.529v-21.884h-1v21.883z" />
+                    </svg>
+                </a>
+
+            </section> <!-- end s-intro -->
+
+
+            <!-- ### about
+            ================================================== -->
+            <section id="about" class="s-about target-section">
+
+
+                <div class="row about-info wide" data-animate-block>
+
+                    <div class="column lg-6 md-12 about-info__pic-block">
+                        <img src="images/portrait.jpg"
+                             alt=""
+                            class="about-info__pic" data-animate-el>
+                    </div>
+
+                    <div class="column lg-6 md-12">
+                        <div class="about-info__text">
+
+                            <h2 class="text-pretitle with-line" data-animate-el>
+                                About
+                            </h2>
+                            <p class="attention-getter" data-animate-el>
+                                I’m Ricardo Cavalheiro, a Software Engineer with a Master’s in Informatics and Computing
+                                Engineering. I’m naturally curious, constantly learning and never quite satisfied with
+                                “good enough”.
+                            </p>
+                           <a href="Software_Engineer_Resume.pdf" 
+  class="btn btn--medium u-fullwidth"
+   data-animate-el
+   target="_blank" 
+   rel="noopener noreferrer">
+   View CV
+</a>
+
+                        </div>
+                    </div>
+                </div> <!-- about-info -->
+
+
+                <div class="row about-expertise" data-animate-block>
+                    <div class="column lg-12">
+
+                        <h2 class="text-pretitle" data-animate-el>Expertise</h2>
+
+                        <ul class="skills-list h1" data-animate-el>
+                            <li>Full-Stack Development</li>
+                            <li>Java & Spring</li>
+                            <li>Python & Machine Learning</li>
+                            <li>React & Angular</li>
+                            <li>Docker & REST APIs</li>
+                            <li>Software Architecture</li>
+                        </ul>
+
+                    </div>
+                </div> <!-- end about-expertise -->
+
 
                 <div class="row about-timelines" data-animate-block>
 
@@ -139,36 +186,60 @@
                         </h2>
 
                         <div class="timeline" data-animate-el>
-
                             <div class="timeline__block">
                                 <div class="timeline__bullet"></div>
                                 <div class="timeline__header">
-                                    <h4 class="timeline__title">Dropbox</h3>
-                                        <h5 class="timeline__meta">Product Designer</h5>
-                                        <p class="timeline__timeframe">August 2019 - Present</p>
+                                    <h4 class="timeline__title">Teya</h4>
+                                    <h5 class="timeline__meta">Junior Software Engineer</h5>
+                                    <p class="timeline__timeframe">Sept 2025 – Present</p>
                                 </div>
                                 <div class="timeline__desc">
-                                    <p>Lorem ipsum Occaecat do esse ex et dolor culpa nisi ex in magna consectetur nisi
-                                        cupidatat laboris esse eiusmod deserunt aute do quis velit esse sed Ut proident
-                                        cupidatat nulla esse cillum laborum occaecat nostrud sit dolor incididunt amet
-                                        est occaecat nisi.</p>
+                                    <p>Still figuring things out...</p>
                                 </div>
                             </div>
 
                             <div class="timeline__block">
                                 <div class="timeline__bullet"></div>
                                 <div class="timeline__header">
-                                    <h4 class="timeline__title">Microsoft</h4>
-                                    <h5 class="timeline__meta">Frontend Developer</h5>
-                                    <p class="timeline__timeframe">August 2016 - July 2019</p>
+                                    <h4 class="timeline__title">INESC TEC</h4>
+                                    <h5 class="timeline__meta">Researcher</h5>
+                                    <p class="timeline__timeframe">Jun 2024 – Aug 2025</p>
                                 </div>
                                 <div class="timeline__desc">
-                                    <p>Lorem ipsum Occaecat do esse ex et dolor culpa nisi ex in magna consectetur nisi
-                                        cupidatat laboris esse eiusmod deserunt aute do quis velit esse sed Ut proident
-                                        cupidatat nulla esse cillum laborum occaecat nostrud sit dolor incididunt amet
-                                        est occaecat nisi.</p>
+                                    <p>Integrated LLMs into a health data anonymization pipeline, automated key
+                                        processes, and reduced system response time by 80% via optimized caching
+                                        strategies.</p>
                                 </div>
                             </div>
+
+
+
+                            <div class="timeline__block">
+                                <div class="timeline__bullet"></div>
+                                <div class="timeline__header">
+                                    <h4 class="timeline__title">Critical Manufacturing</h4>
+                                    <h5 class="timeline__meta">Software Engineering Intern</h5>
+                                    <p class="timeline__timeframe">Feb 2024 – Jun 2024</p>
+                                </div>
+                                <div class="timeline__desc">
+                                    <p>Developed a VR factory simulator using Godot and integrated MES APIs for
+                                        real-time production workflow visualization.</p>
+                                </div>
+                            </div>
+
+                            <div class="timeline__block">
+                                <div class="timeline__bullet"></div>
+                                <div class="timeline__header">
+                                    <h4 class="timeline__title">Fraunhofer Portugal</h4>
+                                    <h5 class="timeline__meta">Software Engineering Intern</h5>
+                                    <p class="timeline__timeframe">Feb 2023 – Jun 2023</p>
+                                </div>
+                                <div class="timeline__desc">
+                                    <p>Created a web app to interface with Kalisto IoT sensors, store real-time data
+                                        using MongoDB, and visualize it on a custom dashboard.</p>
+                                </div>
+                            </div>
+
 
                         </div> <!-- end timeline -->
 
@@ -185,101 +256,129 @@
                             <div class="timeline__block">
                                 <div class="timeline__bullet"></div>
                                 <div class="timeline__header">
-                                    <h4 class="timeline__title">University of Life</h3>
-                                        <h5 class="timeline__meta">Master in Graphic Design</h5>
-                                        <p class="timeline__timeframe">April 2015</p>
+                                    <h4 class="timeline__title">Faculty of Engineering, University of Porto</h4>
+                                    <h5 class="timeline__meta">MSc in Informatics and Computing Engineering</h5>
+                                    <p class="timeline__timeframe">GPA: 18/20</p>
                                 </div>
                                 <div class="timeline__desc">
-                                    <p>Lorem ipsum Occaecat do esse ex et dolor culpa nisi ex in magna consectetur nisi
-                                        cupidatat laboris esse eiusmod deserunt aute do quis velit esse sed Ut proident
-                                        cupidatat nulla esse cillum laborum occaecat nostrud sit dolor incididunt amet
-                                        est occaecat nisi.</p>
+                                    <p>Focused on full-stack development, distributed systems, and artificial
+                                        intelligence. Completed a thesis applying Large Language Models to healthcare
+                                        data anonymization.</p>
                                 </div>
                             </div>
 
                             <div class="timeline__block">
                                 <div class="timeline__bullet"></div>
                                 <div class="timeline__header">
-                                    <h4 class="timeline__title">School of Cool Designers</h4>
-                                    <h5 class="timeline__meta">B.A. Degree in Graphic Design</h5>
-                                    <p class="timeline__timeframe">August 2012</p>
+                                    <h4 class="timeline__title">Budapest University of Technology and Economics</h4>
+                                    <h5 class="timeline__meta">Erasmus+ Exchange Program</h5>
+                                    <p class="timeline__timeframe">GPA: 4.7/5</p>
                                 </div>
                                 <div class="timeline__desc">
-                                    <p>Lorem ipsum Occaecat do esse ex et dolor culpa nisi ex in magna consectetur nisi
-                                        cupidatat laboris esse eiusmod deserunt aute do quis velit esse sed Ut proident
-                                        cupidatat nulla esse cillum laborum occaecat nostrud sit dolor incididunt amet
-                                        est occaecat nisi.</p>
+                                    <p>Studied advanced computer science topics while collaborating with international
+                                        peers. Gained hands-on experience with large-scale distributed systems and data
+                                        engineering.</p>
                                 </div>
                             </div>
+
 
                         </div> <!-- end timeline -->
 
-                        <div class="myskills" id="myskills">
+                    </div> <!-- end column -->
 
-                            
-                            <div class="more" id="more">
-                                <h2>Wanna know more about me?</h2>
 
-                                <div class="socials_links">
-                                    <div class="Social_box">
-                                        <a href="https://github.com/RicardoCavalheiro123" aria-label="github"
-                                            target="_blank">
-                                            <div class="Social_upper">
-                                                <h3>Github</h3>
+                </div> <!-- end about-timelines -->
 
-                                            </div>
-                                            <div>
-                                                <i class="fa-brands fa-github gith fa_l"></i>
+            </section> <!-- end s-about -->
 
-                                            </div>
-                                        </a>
-                                    </div>
-                                    <div class="Social_box">
-                                        <a href="https://www.linkedin.com/in/ricardo-almeida-cavalheiro/"
-                                            aria-label="linkedin" target="_blank">
-                                            <div class="Social_upper__2Drkn">
-                                                <h3>Linkedin</h3>
 
-                                            </div>
-                                            <div>
-                                                <i class="fa-brands fa-linkedin linked fa_l"></i>
-                                            </div>
-                                        </a>
-                                    </div>
-                                    <div class="Social_box">
+           
 
-                                        <a href="mailto:ricardo18-4-2001@hotmail.com" aria-label="email"
-                                            target="_blank">
-                                            <div class="Social_upper__2Drkn">
-                                                <h3>Email</h3>
 
-                                            </div>
-                                            <div>
-                                                <i class="fa-solid fa-envelope-open-text mail fa_l"></i>
-                                            </div>
-                                        </a>
-                                    </div>
-                                </div>
 
-                            </div>
 
-                        </div>
+        
+
+
+            <!-- ### contact
+            ================================================== -->
+            <section id="contact" class="s-contact target-section">
+
+                <div class="row contact-top">
+                    <div class="column lg-12">
+                        <h2 class="text-pretitle">
+                            Get In Touch
+                        </h2>
+
+                        <p class="h1">
+                            Have a project in mind, a question to ask or just want to connect? <br>
+    I’m always happy to have a chat.
+                        </p>
                     </div>
+                </div> <!-- end contact-top -->
+
+                <div class="row contact-bottom">
+                    <div class="column lg-3-t md-5 tab-6 stack-on-550 contact-block">
+                        <h3 class="text-pretitle">Reach me at</h3>
+                        <p class="contact-links">
+                            <a href="mailto:ricardo.almeida.cavalheiro@hotmail.com"
+                                class="mailtoui">ricardo.almeida.cavalheiro@hotmail.com</a><br>
+                            <a href="tel:+351913143918">+351 913 143 918</a>
+
+                        </p>
+                    </div>
+                    <div class="column lg-4 md-5 tab-6 stack-on-550 contact-block">
+                        <h3 class="text-pretitle">Social</h3>
+                        <ul class="contact-social">
+                            <li><a href="https://linkedin.com/in/ricardo-almeida-cavalheiro"
+                                    target="_blank">LinkedIn</a></li>
+                            <li><a href="https://github.com/RicardoCavalheiro123" target="_blank">GitHub</a></li>
+
+                        </ul>
+                    </div>
+                    <div class="column lg-4 md-12 contact-block">
+                        <a href="mailto:ricardo.almeida.cavalheiro@hotmail.com"
+                            class="mailtoui btn btn--medium u-fullwidth contact-btn">Say Hello.</a>
+                    </div>
+                </div> <!-- end contact-bottom -->
+
+            </section> <!-- end contact -->
+
+        </main> <!-- end s-content -->
+
+
+        <!-- ## footer
+        ================================================== -->
+        <footer class="s-footer">
+
+            <div class="row">
+                <div class="column ss-copyright">
+                    <span>© 2025 Ricardo Cavalheiro</span>
+                    <span>All rights reserved.</span>
+
                 </div>
 
+                <div class="ss-go-top">
+                    <a class="smoothscroll" title="Back to Top" href="#top">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill-rule="evenodd"
+                            clip-rule="evenodd">
+                            <path
+                                d="M11 2.206l-6.235 7.528-.765-.645 7.521-9 7.479 9-.764.646-6.236-7.53v21.884h-1v-21.883z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+        </footer> <!-- end s-footer -->
+
+    </div> <!-- end -s-pagewrap -->
 
 
-    </main>
-    <script src="https://unpkg.com/@barba/core"></script>
-    <!-- jsdelivr -->
-    <script src="https://cdn.jsdelivr.net/npm/@barba/core"></script>
-    <script src="js/anime.min.js"></script>
+    <!-- Java Script
+    ================================================== -->
+    <script src="js/plugins.js"></script>
+    <script src="js/main.js"></script>
 
-    <script>
-
-        ScrollReveal().reveal('.astronaut', { delay: 2200, origin: 'left' });
-
-    </script>
 </body>
 
 </html>
